@@ -1,0 +1,49 @@
+{
+  "agent_id": "69994d9a02de7ae3dd4c1b66",
+  "agent_name": "Research Orchestrator",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "research_query": { "type": "string" },
+      "papers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string" },
+            "authors": { "type": "string" },
+            "abstract": { "type": "string" },
+            "publication_date": { "type": "string" },
+            "arxiv_id": { "type": "string" },
+            "categories": { "type": "string" },
+            "relevance_score": { "type": "string" },
+            "key_findings": { "type": "string" },
+            "methodology": { "type": "string" },
+            "conclusions": { "type": "string" },
+            "limitations": { "type": "string" },
+            "significance": { "type": "string" },
+            "category": { "type": "string" }
+          },
+          "required": ["title", "authors", "abstract", "publication_date", "arxiv_id", "categories", "relevance_score", "key_findings", "methodology", "conclusions", "limitations", "significance", "category"],
+          "additionalProperties": false
+        }
+      },
+      "executive_summary": { "type": "string" },
+      "key_findings_section": { "type": "string" },
+      "methodologies_section": { "type": "string" },
+      "market_implications_section": { "type": "string" },
+      "research_gaps_section": { "type": "string" },
+      "comparison_table": { "type": "string" },
+      "citation_list": { "type": "string" },
+      "actionable_takeaways": { "type": "string" },
+      "cross_paper_themes": { "type": "string" },
+      "entrepreneurial_implications": { "type": "string" },
+      "total_papers_found": { "type": "string" }
+    },
+    "required": ["research_query", "papers", "executive_summary", "key_findings_section", "methodologies_section", "market_implications_section", "research_gaps_section", "comparison_table", "citation_list", "actionable_takeaways", "cross_paper_themes", "entrepreneurial_implications", "total_papers_found"],
+    "additionalProperties": false
+  }
+}

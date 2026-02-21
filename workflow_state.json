@@ -1,0 +1,51 @@
+{
+  "agents": {
+    "paper_discovery_agent": {
+      "agent_id": "69994d7ffc4ac560ff186397",
+      "name": "Paper Discovery Agent",
+      "type": "sub_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["ARXIV_SEARCH_PAPERS", "ARXIV_GET_PAPER_METADATA"]
+    },
+    "insight_extraction_agent": {
+      "agent_id": "69994d80711ecaca449d053b",
+      "name": "Insight Extraction Agent",
+      "type": "sub_agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "tools": []
+    },
+    "summary_structuring_agent": {
+      "agent_id": "69994d63f43190cdde8495e5",
+      "name": "Summary Structuring Agent",
+      "type": "sub_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": []
+    },
+    "research_orchestrator": {
+      "agent_id": "69994d9a02de7ae3dd4c1b66",
+      "name": "Research Orchestrator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": [],
+      "managed_agents": [
+        "69994d7ffc4ac560ff186397",
+        "69994d80711ecaca449d053b",
+        "69994d63f43190cdde8495e5"
+      ]
+    },
+    "knowledge_publisher_agent": {
+      "agent_id": "69994daefc4ac560ff18639c",
+      "name": "Knowledge Publisher Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["NOTION_CREATE_NOTION_PAGE", "NOTION_ADD_PAGE_CONTENT", "GITHUB_CREATE_A_REPOSITORY_FOR_THE_AUTHENTICATED_USER", "GITHUB_CREATE_A_GIST"]
+    }
+  },
+  "primary_agent_id": "69994d9a02de7ae3dd4c1b66",
+  "publisher_agent_id": "69994daefc4ac560ff18639c"
+}

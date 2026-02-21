@@ -1,0 +1,22 @@
+{
+  "agent_id": "69994d63f43190cdde8495e5",
+  "agent_name": "Summary Structuring Agent",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "executive_summary": { "type": "string" },
+      "key_findings_section": { "type": "string" },
+      "methodologies_section": { "type": "string" },
+      "market_implications_section": { "type": "string" },
+      "research_gaps_section": { "type": "string" },
+      "comparison_table": { "type": "string" },
+      "citation_list": { "type": "string" },
+      "actionable_takeaways": { "type": "string" }
+    },
+    "required": ["executive_summary", "key_findings_section", "methodologies_section", "market_implications_section", "research_gaps_section", "comparison_table", "citation_list", "actionable_takeaways"],
+    "additionalProperties": false
+  }
+}

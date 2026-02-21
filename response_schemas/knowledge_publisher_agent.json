@@ -1,0 +1,20 @@
+{
+  "agent_id": "69994daefc4ac560ff18639c",
+  "agent_name": "Knowledge Publisher Agent",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "notion_published": { "type": "string" },
+      "notion_page_url": { "type": "string" },
+      "github_published": { "type": "string" },
+      "github_url": { "type": "string" },
+      "publish_summary": { "type": "string" },
+      "errors": { "type": "string" }
+    },
+    "required": ["notion_published", "notion_page_url", "github_published", "github_url", "publish_summary", "errors"],
+    "additionalProperties": false
+  }
+}

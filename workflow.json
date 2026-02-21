@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Research Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Research Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "69994d9a02de7ae3dd4c1b66"
+    },
+    {
+      "id": "paper_discovery_agent",
+      "type": "Agent",
+      "label": "Paper Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69994d7ffc4ac560ff186397"
+    },
+    {
+      "id": "insight_extraction_agent",
+      "type": "Agent",
+      "label": "Insight Extraction Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69994d80711ecaca449d053b"
+    },
+    {
+      "id": "summary_structuring_agent",
+      "type": "Agent",
+      "label": "Summary Structuring Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69994d63f43190cdde8495e5"
+    },
+    {
+      "id": "publisher_agent",
+      "type": "Agent",
+      "label": "Knowledge Publisher Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69994daefc4ac560ff18639c"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Research Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "paper_discovery_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "insight_extraction_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "summary_structuring_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "publisher_agent"
+    },
+    {
+      "source": "publisher_agent",
+      "target": "output_node"
+    }
+  ]
+}

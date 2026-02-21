@@ -1,0 +1,70 @@
+{
+  "agent_name": "Research Orchestrator",
+  "agent_id": "69994d9a02de7ae3dd4c1b66",
+  "description": "Coordinates paper discovery, insight extraction, and summary structuring sub-agents; aggregates results into a unified research report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "research_query": "string",
+    "papers": [
+      {
+        "title": "string",
+        "authors": "string",
+        "abstract": "string",
+        "publication_date": "string",
+        "arxiv_id": "string",
+        "categories": "string",
+        "relevance_score": "string",
+        "key_findings": "string",
+        "methodology": "string",
+        "conclusions": "string",
+        "limitations": "string",
+        "significance": "string",
+        "category": "string"
+      }
+    ],
+    "executive_summary": "string",
+    "key_findings_section": "string",
+    "methodologies_section": "string",
+    "market_implications_section": "string",
+    "research_gaps_section": "string",
+    "comparison_table": "string",
+    "citation_list": "string",
+    "actionable_takeaways": "string",
+    "cross_paper_themes": "string",
+    "entrepreneurial_implications": "string",
+    "total_papers_found": "string"
+  },
+  "example_response": {
+    "research_query": "sample string",
+    "papers": [
+      {
+        "title": "sample string",
+        "authors": "sample string",
+        "abstract": "sample string",
+        "publication_date": "sample string",
+        "arxiv_id": "sample string",
+        "categories": "sample string",
+        "relevance_score": "sample string",
+        "key_findings": "sample string",
+        "methodology": "sample string",
+        "conclusions": "sample string",
+        "limitations": "sample string",
+        "significance": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "executive_summary": "sample string",
+    "key_findings_section": "sample string",
+    "methodologies_section": "sample string",
+    "market_implications_section": "sample string",
+    "research_gaps_section": "sample string",
+    "comparison_table": "sample string",
+    "citation_list": "sample string",
+    "actionable_takeaways": "sample string",
+    "cross_paper_themes": "sample string",
+    "entrepreneurial_implications": "sample string",
+    "total_papers_found": "sample string"
+  }
+}

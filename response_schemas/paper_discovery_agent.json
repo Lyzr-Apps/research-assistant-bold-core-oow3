@@ -1,0 +1,33 @@
+{
+  "agent_id": "69994d7ffc4ac560ff186397",
+  "agent_name": "Paper Discovery Agent",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "papers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string" },
+            "authors": { "type": "string" },
+            "abstract": { "type": "string" },
+            "publication_date": { "type": "string" },
+            "arxiv_id": { "type": "string" },
+            "categories": { "type": "string" },
+            "relevance_score": { "type": "string" }
+          },
+          "required": ["title", "authors", "abstract", "publication_date", "arxiv_id", "categories", "relevance_score"],
+          "additionalProperties": false
+        }
+      },
+      "total_papers_found": { "type": "string" },
+      "search_query": { "type": "string" }
+    },
+    "required": ["papers", "total_papers_found", "search_query"],
+    "additionalProperties": false
+  }
+}

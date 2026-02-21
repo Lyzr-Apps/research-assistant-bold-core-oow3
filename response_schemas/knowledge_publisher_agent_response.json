@@ -1,0 +1,24 @@
+{
+  "agent_name": "Knowledge Publisher Agent",
+  "agent_id": "69994daefc4ac560ff18639c",
+  "description": "Pushes approved research summaries to Notion as structured pages and commits documentation files to a GitHub repository",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "notion_published": "string",
+    "notion_page_url": "string",
+    "github_published": "string",
+    "github_url": "string",
+    "publish_summary": "string",
+    "errors": "string"
+  },
+  "example_response": {
+    "notion_published": "sample string",
+    "notion_page_url": "sample string",
+    "github_published": "sample string",
+    "github_url": "sample string",
+    "publish_summary": "sample string",
+    "errors": "sample string"
+  }
+}
